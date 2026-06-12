@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Lesson — DevRise Editor</title>
+  <link rel="stylesheet" href="./css/style.css" />
+  <link rel="stylesheet" href="./css/editor.css" />
+  <link rel="stylesheet" href="./css/responsive.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">DevRise Africa</a>
+      <nav class="nav-links">
+        <a href="courses.html">Back to courses</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="editor-panel" aria-hidden="false">
+      <div class="container editor-header">
+        <div class="editor-title">
+          <strong id="lesson-title">Lesson</strong>
+          <div id="lesson-sub" class="muted">live playground</div>
+        </div>
+        <div class="editor-actions">
+          <button id="run-btn" class="btn btn-primary">Run</button>
+          <button id="reset-btn" class="btn btn-secondary">Reset</button>
+          <button id="download-btn" class="btn btn-secondary">Download</button>
+        </div>
+      </div>
+
+      <div class="editor-body container">
+        <aside class="editor-files">
+          <div class="file-tabs" role="tablist" id="file-tabs"></div>
+          <div class="file-editor">
+            <textarea id="code-area" spellcheck="false" aria-label="code editor"></textarea>
+          </div>
+        </aside>
+
+        <section class="editor-preview">
+          <div class="preview-toolbar">
+            <span class="eyebrow">Live Preview</span>
+            <label style="font-size:0.9rem"><input id="autorun" type="checkbox" /> Auto-run</label>
+          </div>
+          <iframe id="preview" sandbox="allow-scripts allow-forms" title="preview"></iframe>
+          <div class="preview-console hidden" id="console">
+            <strong>Console</strong>
+            <div id="console-output"></div>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="./js/lesson.js"></script>
+</body>
+</html>

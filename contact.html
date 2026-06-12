@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | DevRise Africa</title>
+  <meta name="description" content="Contact DevRise Africa for courses, employer partnerships, jobs and student opportunities." />
+  <link rel="stylesheet" href="./css/style.css" />
+  <link rel="stylesheet" href="./css/animations.css" />
+  <link rel="stylesheet" href="./css/responsive.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">DevRise Africa</a>
+      <button class="nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="courses.html">Courses</a>
+        <a href="jobs.html">Jobs</a>
+        <a href="employers.html">Employers</a>
+        <a href="contact.html">Contact</a>
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode">Dark</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero contact-hero">
+      <div class="container page-hero-inner" data-animate>
+        <span class="eyebrow">Get in Touch</span>
+        <h1>We’re here to support your learning and employer partnership needs.</h1>
+        <p>Reach out for course guidance, hiring inquiries, or campus club collaboration.</p>
+      </div>
+    </section>
+
+    <section class="section contact-section">
+      <div class="container contact-grid">
+        <div class="contact-info" data-animate>
+          <span class="eyebrow">Contact details</span>
+          <h2>Let's connect</h2>
+          <p>Email us at <a href="mailto:hello@devriseafrica.com">hello@devriseafrica.com</a> or send a message using the form.</p>
+          <div class="contact-meta">
+            <div>
+              <strong>Phone</strong>
+              <span>+234 800 123 4567</span>
+            </div>
+            <div>
+              <strong>Office</strong>
+              <span>Remote-first, Africa-wide</span>
+            </div>
+          </div>
+        </div>
+        <form id="contact-form" class="contact-form" data-animate>
+          <label for="name">Full name</label>
+          <input id="name" name="name" type="text" required />
+          <label for="email">Email address</label>
+          <input id="email" name="email" type="email" required />
+          <label for="message">Your message</label>
+          <textarea id="message" name="message" rows="6" required></textarea>
+          <button class="btn btn-primary" type="submit">Send Message</button>
+          <p class="form-feedback" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand footer-brand" href="index.html">DevRise Africa</a>
+        <p>Building technical confidence and career pathways for students across Africa.</p>
+      </div>
+      <div>
+        <h4>Navigate</h4>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="courses.html">Courses</a>
+      </div>
+      <div>
+        <h4>Connect</h4>
+        <a href="jobs.html">Jobs</a>
+        <a href="employers.html">Employers</a>
+        <a href="#">Privacy</a>
+      </div>
+    </div>
+    <p class="footer-copy">© 2026 DevRise Africa. All rights reserved.</p>
+  </footer>
+
+  <button class="back-to-top" aria-label="Back to top">↑</button>
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>

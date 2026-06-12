@@ -1,0 +1,156 @@
+/* Editor panel styles (responsive) */
+:root{
+  --editor-gap: 12px;
+}
+
+/* Panel fills viewport minus header */
+.editor-panel {
+  padding: 12px 0 24px;
+  background: linear-gradient(180deg, rgba(0,0,0,0.6), rgba(0,0,0,0.4));
+  color: var(--text);
+  min-height: calc(100vh - 76px); /* header ~76px */
+  box-sizing: border-box;
+}
+
+.editor-panel.hidden { display: none; }
+
+.editor-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 0.5rem 0;
+}
+
+.editor-title { font-weight: 700; }
+
+.editor-actions { display:flex; gap:0.5rem; align-items:center; }
+
+/* Make editor area fill available space */
+.editor-body {
+  display: grid;
+  grid-template-columns: 60% 40%;
+  gap: var(--editor-gap);
+  align-items: stretch;
+  margin-top: 12px;
+  height: calc(100vh - 160px); /* header + controls taken into account */
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+/* files list/editor */
+.editor-files {
+  background: rgba(255,255,255,0.03);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  display:flex;
+  flex-direction:column;
+  height: 100%;
+  min-height: 0; /* important for flex children to size correctly */
+  overflow: hidden;
+}
+
+.file-tabs {
+  display:flex;
+  gap:6px;
+  padding:8px;
+  background: rgba(0,0,0,0.06);
+  border-bottom: 1px solid var(--border);
+  flex-shrink: 0;
+}
+
+.file-tab {
+  background: transparent;
+  border: none;
+  color: var(--text);
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.file-tab.active {
+  background: rgba(255,122,0,0.14);
+  color: #111;
+  font-weight:700;
+}
+
+.file-editor {
+  padding:10px;
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+/* support both id names used in project */
+#editor-textarea,
+#code-area {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  resize: none;
+  font-family: "Consolas", "Courier New", monospace;
+  font-size: 13px;
+  color: #e6edf3;
+  background: #0b0b0b;
+  border: 1px solid rgba(255,255,255,0.04);
+  padding: 12px;
+  border-radius: 8px;
+  line-height: 1.45;
+  box-sizing: border-box;
+  overflow: auto;
+}
+
+/* preview area */
+.editor-preview {
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+  height: 100%;
+}
+
+.preview-toolbar {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  color:var(--muted);
+  flex-shrink: 0;
+}
+
+#preview {
+  width:100%;
+  height: calc(100% - 48px); /* leave space for console if visible */
+  border-radius:12px;
+  border:1px solid var(--border);
+  background:#fff;
+  box-sizing: border-box;
+}
+
+/* console */
+.preview-console {
+  margin-top:8px;
+  background:rgba(0,0,0,0.6);
+  padding:10px;
+  border-radius:8px;
+  max-height:160px;
+  overflow:auto;
+  color:var(--text);
+  flex-shrink: 0;
+}
+
+.preview-console.hidden { display:none; }
+
+#console-output div { padding:4px 0; border-bottom:1px dashed rgba(255,255,255,0.02); color:var(--muted); }
+
+/* responsive */
+@media (max-width: 980px) {
+  .editor-body { grid-template-columns: 1fr; height: calc(100vh - 200px); }
+  #preview { height: 320px; }
+  #editor-textarea,
+  #code-area { min-height:260px; }
+}
+
+@media (max-width: 560px) {
+  .editor-body { height: calc(100vh - 220px); }
+  #preview { height: 260px; }
+}

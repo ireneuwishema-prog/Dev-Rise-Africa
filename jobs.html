@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jobs | DevRise Africa</title>
+  <meta name="description" content="Search for jobs and internships available through DevRise Africa employer partners." />
+  <link rel="stylesheet" href="./css/style.css" />
+  <link rel="stylesheet" href="./css/animations.css" />
+  <link rel="stylesheet" href="./css/responsive.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">DevRise Africa</a>
+      <button class="nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="courses.html">Courses</a>
+        <a href="jobs.html">Jobs</a>
+        <a href="employers.html">Employers</a>
+        <a href="contact.html">Contact</a>
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode">Dark</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero jobs-hero">
+      <div class="container page-hero-inner" data-animate>
+        <span class="eyebrow">Opportunities</span>
+        <h1>Find paid internships and junior developer roles.</h1>
+        <p>Search available positions from our network of African employers and startups.</p>
+      </div>
+    </section>
+
+    <section class="section job-search" data-animate>
+      <div class="container">
+        <div class="search-panel">
+          <input id="job-search-input" type="text" placeholder="Search by title, skill, or company" />
+          <select id="job-filter-select">
+            <option value="all">All tracks</option>
+            <option value="frontend">Frontend</option>
+            <option value="backend">Backend</option>
+            <option value="data">Data</option>
+          </select>
+        </div>
+        <div class="grid job-grid">
+          <article class="job-card" data-track="frontend" data-title="frontend engineer" data-company="Amah Tech" data-animate>
+            <h3>Frontend Engineer</h3>
+            <p>Amah Tech — Remote</p>
+            <span>Requirements: React, UI, HTML/CSS</span>
+          </article>
+          <article class="job-card" data-track="backend" data-title="api developer" data-company="Nexa Labs" data-animate>
+            <h3>API Developer</h3>
+            <p>Nexa Labs — Nairobi</p>
+            <span>Requirements: Node.js, PostgreSQL, REST</span>
+          </article>
+          <article class="job-card" data-track="data" data-title="data analyst" data-company="Bright Analytics" data-animate>
+            <h3>Data Analyst</h3>
+            <p>Bright Analytics — Accra</p>
+            <span>Requirements: Python, SQL, dashboards</span>
+          </article>
+          <article class="job-card" data-track="frontend" data-title="ui developer" data-company="Kubwa Digital" data-animate>
+            <h3>UI Developer</h3>
+            <p>Kubwa Digital — Lagos</p>
+            <span>Requirements: JavaScript, accessibility, design systems</span>
+          </article>
+          <article class="job-card" data-track="backend" data-title="cloud engineer" data-company="Ubuntu Tech" data-animate>
+            <h3>Cloud Engineer</h3>
+            <p>Ubuntu Tech — Cape Town</p>
+            <span>Requirements: AWS, deployment, automation</span>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand footer-brand" href="index.html">DevRise Africa</a>
+        <p>Building technical confidence and career pathways for students across Africa.</p>
+      </div>
+      <div>
+        <h4>Navigate</h4>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="courses.html">Courses</a>
+      </div>
+      <div>
+        <h4>Connect</h4>
+        <a href="employers.html">Employers</a>
+        <a href="contact.html">Contact</a>
+        <a href="#">Privacy</a>
+      </div>
+    </div>
+    <p class="footer-copy">© 2026 DevRise Africa. All rights reserved.</p>
+  </footer>
+
+  <button class="back-to-top" aria-label="Back to top">↑</button>
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>

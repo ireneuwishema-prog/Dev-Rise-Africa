@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Courses | DevRise Africa</title>
+  <meta name="description" content="Browse training tracks at DevRise Africa and filter courses by skill path." />
+  <link rel="stylesheet" href="./css/style.css" />
+  <link rel="stylesheet" href="./css/animations.css" />
+  <link rel="stylesheet" href="./css/responsive.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">DevRise Africa</a>
+      <button class="nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="courses.html">Courses</a>
+        <a href="jobs.html">Jobs</a>
+        <a href="employers.html">Employers</a>
+        <a href="contact.html">Contact</a>
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode">Dark</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero courses-hero">
+      <div class="container page-hero-inner" data-animate>
+        <span class="eyebrow">Courses</span>
+        <h1>Learn the skills employers need.</h1>
+        <p>Choose a course path, build real systems, and prepare for technical interviews with practical challenges.</p>
+      </div>
+    </section>
+
+    <section class="section course-filter" data-animate>
+      <div class="container">
+        <div class="filter-row">
+          <div class="filter-group">
+            <button class="filter-btn active" data-category="all">All</button>
+            <button class="filter-btn" data-category="frontend">Frontend</button>
+            <button class="filter-btn" data-category="backend">Backend</button>
+            <button class="filter-btn" data-category="data">Data</button>
+            <button class="filter-btn" data-category="career">Career</button>
+          </div>
+        </div>
+        <div class="grid course-grid">
+          <article class="course-card" data-category="frontend" data-lesson="responsive-web-design" data-animate>
+            <h3>Responsive Web Design</h3>
+            <p>Master HTML, CSS and modern layout patterns to build polished web pages.</p>
+            <span class="course-tag">Frontend</span>
+            <a class="btn btn-secondary" href="lesson.html?lesson=responsive-web-design">Open Lesson</a>
+          </article>
+
+          <article class="course-card" data-category="backend" data-lesson="server-side-apis" data-animate>
+            <h3>Server-side APIs</h3>
+            <p>Build Node.js APIs, work with databases, authentication and deploy hosted services.</p>
+            <span class="course-tag">Backend</span>
+            <a class="btn btn-secondary" href="lesson.html?lesson=server-side-apis">Open Lesson</a>
+          </article>
+
+          <article class="course-card" data-category="data" data-lesson="data-analytics" data-animate>
+            <h3>Data Analytics</h3>
+            <p>Gain insight with Python, visualization, data cleaning and dashboard creation.</p>
+            <span class="course-tag">Data</span>
+            <a class="btn btn-secondary" href="lesson.html?lesson=data-analytics">Open Lesson</a>
+          </article>
+
+          <article class="course-card" data-category="career" data-lesson="portfolio-launch" data-animate>
+            <h3>Portfolio Launch</h3>
+            <p>Create a professional portfolio site, improve your CV and prepare compelling applications.</p>
+            <span class="course-tag">Career</span>
+            <a class="btn btn-secondary" href="lesson.html?lesson=portfolio-launch">Open Lesson</a>
+          </article>
+
+          <article class="course-card" data-category="frontend" data-lesson="ui-interaction" data-animate>
+            <h3>UI & Interaction Design</h3>
+            <p>Learn design systems, accessibility, and interaction patterns for modern interfaces.</p>
+            <span class="course-tag">Frontend</span>
+            <a class="btn btn-secondary" href="lesson.html?lesson=ui-interaction">Open Lesson</a>
+          </article>
+
+          <article class="course-card" data-category="backend" data-lesson="cloud-devops" data-animate>
+            <h3>Cloud & DevOps</h3>
+            <p>Deploy services, automate builds and manage cloud infrastructure for production-ready software.</p>
+            <span class="course-tag">Backend</span>
+            <a class="btn btn-secondary" href="lesson.html?lesson=cloud-devops">Open Lesson</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editor panel: opens when user clicks "Open Lesson" -->
+    <section id="editor-panel" class="editor-panel hidden" aria-hidden="true">
+      <div class="editor-header">
+        <div class="editor-title">
+          <strong id="editor-lesson-title">Lesson</strong>
+          <span id="editor-lesson-sub">— live playground</span>
+        </div>
+        <div class="editor-actions">
+          <button id="editor-run" class="btn btn-primary">Run</button>
+          <button id="editor-reset" class="btn btn-secondary">Reset</button>
+          <button id="editor-download" class="btn btn-secondary">Download</button>
+          <button id="editor-close" class="btn">Close</button>
+        </div>
+      </div>
+
+      <div class="editor-body container">
+        <aside class="editor-files">
+          <div class="file-tabs" role="tablist">
+            <button class="file-tab active" data-file="index.html">index.html</button>
+            <button class="file-tab" data-file="style.css">style.css</button>
+            <button class="file-tab" data-file="script.js">script.js</button>
+          </div>
+          <div class="file-editor">
+            <textarea id="editor-textarea" spellcheck="false" aria-label="code editor"></textarea>
+          </div>
+        </aside>
+
+        <section class="editor-preview">
+          <div class="preview-toolbar">
+            <span class="eyebrow">Live Preview</span>
+            <label><input id="auto-run" type="checkbox" /> Auto-run</label>
+          </div>
+          <iframe id="preview-frame" sandbox="allow-scripts allow-forms" title="Preview"></iframe>
+          <div class="preview-console hidden" id="preview-console" aria-live="polite">
+            <strong>Console</strong>
+            <div id="console-output"></div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand footer-brand" href="index.html">DevRise Africa</a>
+        <p>Building technical confidence and career pathways for students across Africa.</p>
+      </div>
+      <div>
+        <h4>Navigate</h4>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="jobs.html">Jobs</a>
+      </div>
+      <div>
+        <h4>Connect</h4>
+        <a href="employers.html">Employers</a>
+        <a href="contact.html">Contact</a>
+        <a href="#">Privacy</a>
+      </div>
+    </div>
+    <p class="footer-copy">© 2026 DevRise Africa. All rights reserved.</p>
+  </footer>
+
+  <button class="back-to-top" aria-label="Back to top">↑</button>
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>
